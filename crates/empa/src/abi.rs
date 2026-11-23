@@ -310,3 +310,147 @@ unsafe impl Sized for Mat4x4 {
         layout: MemoryUnitLayout::Matrix4x4,
     }];
 }
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec2_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::FloatVector2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec2_i32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::IntegerVector2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec2_u32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::UnsignedIntegerVector2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec3_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::FloatVector3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec3_i32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::IntegerVector3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec3_u32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::UnsignedIntegerVector3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec4_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::FloatVector4,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec4_i32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::IntegerVector4,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::vec4_u32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::UnsignedIntegerVector4,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat2x2_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix2x2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat2x3_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix2x3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat2x4_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix2x4,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat3x2_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix3x2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat3x3_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix3x3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat3x4_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix3x4,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat4x2_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix4x2,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat4x3_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix4x3,
+    }];
+}
+
+#[cfg(feature = "risl")]
+unsafe impl Sized for risl::primitive::mat4x4_f32 {
+    const LAYOUT: &'static [MemoryUnit] = &[MemoryUnit {
+        offset: 0,
+        layout: MemoryUnitLayout::Matrix4x4,
+    }];
+}
